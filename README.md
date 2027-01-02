@@ -32,6 +32,58 @@ Pilih PDF asli di **PDF ke Word**. Untuk halaman pindai, pengenalan karakter oto
 
 Kotak-kotak pada pratinjau menunjukkan area transparan. Setelah menghapus latar, simpan PNG jika gambar akan ditempel di atas desain lain. Jika formulir mewajibkan JPG, gunakan **PNG ke JPG** dan pilih warna latar yang disyaratkan.
 
+## Enam latihan dengan hasil yang bisa diperiksa
+
+Gunakan berkas latihan di halaman alat atau data rekaan di bawah. Jika sebuah langkah memerlukan alat kedua, unduh hasil pertama dan pilih berkas itu di alat berikutnya. Simpan berkas asli agar Anda bisa membandingkan hasil.
+
+### 1. Ganti halaman terakhir tanpa mengetik ulang brosur
+
+Buka [Hapus Halaman PDF](https://jafarix.com/alat/hapus-halaman-pdf/#jr-guide47). Untuk brosur lima halaman, hapus halaman 5 yang berisi harga lama. Buka hasil unduhan dan periksa bahwa halaman 4 masih utuh.
+
+Di [Gabungkan PDF](https://jafarix.com/alat/gabungkan-pdf/), pilih hasil empat halaman dan daftar harga baru satu halaman. Letakkan daftar harga di belakang. Hasil akhirnya harus memuat lima halaman dengan tanggal harga terbaru di halaman terakhir.
+
+[Tonton caranya di YouTube](https://www.youtube.com/watch?v=OworL3Ij5Ig) · [Versi singkat](https://www.youtube.com/shorts/iNETyDXE_9U)
+
+### 2. Bedakan sel kosong dari saldo nol
+
+Di [PDF ke Excel](https://jafarix.com/alat/pdf-ke-excel/#jr-lab), unduh PDF latihan dan ubah kedua halaman ke XLSX dengan pengaturan awal. Periksa empat sel sebelum menjumlahkan saldo.
+
+| Sel | Nilai dalam contoh | Yang perlu diperhatikan |
+| --- | --- | --- |
+| A4 | `000015` | Kode punya empat nol di depan |
+| C4 | Kosong | Kolom catatan tetap tersedia |
+| D4 | `15,75` | Koma adalah pemisah desimal |
+| D5 | `0` | Saldo tercatat dengan nilai nol |
+
+Hasil ekspor menyimpan teks untuk melindungi kode. Jika ingin menjumlahkan saldo, ubah hanya kolom nominal menjadi angka. Untuk diperiksa di aplikasi lain, gunakan [Excel ke CSV](https://jafarix.com/alat/excel-ke-csv/) dan pilih kolom yang diperlukan. Periksa kembali pemisah desimal saat impor.
+
+### 3. Baca angka pada gambar dan temukan sumber salah ketik
+
+Buka [JPG ke Teks](https://jafarix.com/alat/jpg-ke-teks/) lalu coba gambar laporan. Jalankan konversi dan cari baris `TOTAL AMOUNT`. Kelima digit setelahnya harus terbaca `84752`. Jika ada digit meragukan, bandingkan dengan gambar yang diperbesar. Untuk gambar miring, gunakan [Putar Foto](https://jafarix.com/alat/putar-foto/) pada salinan lalu ulangi pembacaan.
+
+### 4. Periksa harga setelah dua diskon
+
+Masukkan harga Rp120.000 dan jumlah satu di [Kalkulator Diskon](https://jafarix.com/alat/kalkulator-diskon/). Pilih diskon 25% lalu 10%, tanpa biaya atau pajak. Harga pertama menjadi Rp90.000. Diskon kedua memotong Rp9.000 dari harga tersebut.
+
+Total akhirnya Rp81.000. Di [Kalkulator Persentase](https://jafarix.com/alat/kalkulator-persentase/), hitung berapa persen penghematan Rp39.000 dari Rp120.000. Hasilnya 32,5%.
+
+### 5. Siapkan gambar untuk fotokopi
+
+Buka [Gabungkan Foto](https://jafarix.com/alat/gabungkan-foto/#jr-guide47) dan unduh contoh gambar gunung dan bentuk geometris dari bagian latihan. Susun dua gambar mendatar dengan jarak 12 piksel dan tampilkan keduanya secara utuh. Pada ukuran asli, hasilnya 780 × 240 piksel.
+
+Simpan kolase. Di [Foto Hitam Putih](https://jafarix.com/alat/foto-hitam-putih/), periksa apakah lingkaran dan latarnya masih mudah dibedakan setelah warna dihilangkan.
+
+### 6. Jaga kode produk saat berpindah dari CSV ke JSON
+
+Coba dua baris berikut di [CSV ke JSON](https://jafarix.com/alat/csv-ke-json/).
+
+```csv
+kode,barang
+0007,Kertas
+```
+
+Gunakan baris pertama sebagai judul kolom, pemisah koma dan keluaran berupa objek per baris. Matikan konversi angka. Buka [Format JSON](https://jafarix.com/alat/format-json/) dan periksa apakah nilai kode tetap `"0007"`. Jika yang muncul hanya `7`, ulangi dari CSV asli agar jumlah nol di depan dapat dipertahankan.
+
 [Tutorial PNG ke JPG di YouTube](https://www.youtube.com/watch?v=A18W4q1r9fs) · [Semua layanan JafaRix](https://jafarix.com/) · [English tools](https://jafarix.com/en/)
 
 Simpan dokumen asli sampai Anda selesai memeriksa hasilnya. Untuk melaporkan kendala, gunakan [halaman kontak JafaRix](https://jafarix.com/hubungi-kami). Sebutkan alat, format, ukuran file, dan pesan kesalahan. Hindari mengunggah dokumen pribadi ke forum publik.
